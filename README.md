@@ -45,7 +45,7 @@
 
 ### 🌐 Universal Game Localization
 
-A lightweight game-localization preparation toolkit. Scans game folders, extracts supported text, creates translation batches, validates translations, and builds safe patch copies.
+A lightweight game-localization toolkit. Scans game folders, extracts supported text, creates token-efficient translation batches, tracks progress, validates translations, and builds safe patch copies.
 
 [![Repo](https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ADMOSSx/Universal-Game-Localization)
 [![Release](https://img.shields.io/github/v/release/ADMOSSx/Universal-Game-Localization?style=flat-square&color=171717)](https://github.com/ADMOSSx/Universal-Game-Localization/releases)
@@ -55,7 +55,7 @@ A lightweight game-localization preparation toolkit. Scans game folders, extract
 
 ### 📥 ADMOSS Downloader
 
-Android media downloader with queues, playlists, a built-in player, background downloads, and GitHub-based app updates.
+Android media downloader with queues, playlists, a built-in player, background downloads, movie/series organization, offline file sharing, and GitHub-based app updates.
 
 [![Repo](https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ADMOSSx/ADMOSS-Downloader)
 [![Latest release](https://img.shields.io/github/v/release/ADMOSSx/ADMOSS-Downloader?style=flat-square&color=171717)](https://github.com/ADMOSSx/ADMOSS-Downloader/releases/latest)
