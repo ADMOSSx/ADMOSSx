@@ -13,6 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS- BUILDING-00E599?style=for-the-badge&labelColor=101010&logo=github&logoColor=00E599" />
 <img src="https://img.shields.io/badge/FOCUS-OPEN_SOURCE-161616?style=for-the-badge&labelColor=101010&logo=opensourceinitiative&logoColor=00E599" />
 <img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-161616?style=for-the-badge&labelColor=101010&logo=stackoverflow&logoColor=00E599" />
+<a href="https://admossx.github.io/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-00E599?style=for-the-badge&labelColor=101010&logo=googlechrome&logoColor=00E599" alt="Visit portfolio" /></a>
 
 </div>
 
@@ -45,7 +46,7 @@
 
 ### 🌐 Universal Game Localization
 
-A lightweight game-localization toolkit. Scans game folders, extracts supported text, creates token-efficient translation batches, tracks progress, validates translations, and builds safe patch copies.
+A game-localization toolkit for OpenCode with local extraction and validation, token-efficient batches for manual or AI-assisted translation, and Arabic/RTL-aware patch workflows.
 
 [![Repo](https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ADMOSSx/Universal-Game-Localization)
 [![Release](https://img.shields.io/github/v/release/ADMOSSx/Universal-Game-Localization?style=flat-square&color=171717)](https://github.com/ADMOSSx/Universal-Game-Localization/releases)
