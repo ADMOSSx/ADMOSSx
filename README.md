@@ -74,6 +74,26 @@ A desktop PDF reader and annotator with live collaborative study rooms, synchron
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎞️ Reelio
+
+Android movie and series player with automatic season/episode detection, subtitle support, continue watching, poster selection, and an organized local library.
+
+[![Repo](https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ADMOSSx/Reelio)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 MOVORA
+
+Android personal media library with organized movie/show collections, built-in playback, offline artwork, and direct phone-to-phone media sharing.
+
+[![Repo](https://img.shields.io/badge/VIEW_PROJECT-00E599?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ADMOSSx/MOVORA)
+
+</td>
+</tr>
 </table>
 
 ## `03 / TECH & TOOLING`
